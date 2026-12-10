@@ -5,11 +5,28 @@ Then click to check.
 
 Each answer says which notes section (§) it comes from.
 
-There is no BJT tutorial sheet, so Part A is all past-final questions.
-
 ---
 
-## Part A: Past-final questions
+## Part A: Tutorial and past-final questions
+
+### Q1 (Tutorial Ch4 Q1)
+
+Draw a cross section of an npn BJT in forward active mode and show the main electron and hole **currents** flowing through it.
+
+<details><summary>Answer</summary>
+
+Don't get tricked: draw the **currents**, not the carrier fluxes. Electron current points **opposite** to the electron flux (negative charge). Hole flux and hole current point the same way.
+
+![Official answer](../img/20/ans-ch4-q1.png)
+
+- Blue, **electron current**: electrons are injected from the n⁺ emitter into the base and collected by the collector. As a current it points from C to E: I_C flows **into** the collector, I_E **out of** the emitter.
+- Pink, **hole current**: holes enter at the base contact (that's I_B) and escape out of the base into the emitter.
+
+From: §2, §1
+
+</details>
+
+---
 
 ### F2018-3a (Final 2018 Q3a)
 

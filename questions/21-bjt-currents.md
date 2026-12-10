@@ -9,7 +9,163 @@ kT/e = 0.026 V. nᵢ² ≈ 2.1 × 10²⁰ cm⁻⁶. e = 1.6 × 10⁻¹⁹ C. ε_
 
 ---
 
-## Part A: Past-final questions
+## Part A: Tutorial and past-final questions
+
+### Q2 (Tutorial Ch4 Q2)
+
+The collector current of a BJT in forward active mode can be found from the carrier concentration profiles. In which region is the collector current calculated?
+
+<details><summary>Answer</summary>
+
+**The base.** I_C is the minority carrier diffusion current across the base, set by the gradient of the minority carrier concentration there.
+
+From: §1
+
+</details>
+
+---
+
+### Q3 (Tutorial Ch4 Q3)
+
+For an npn BJT with a narrow base, derive the relationship between the current gain β and the emitter efficiency γ. Neglect the reverse leakage across the BC junction. Explain each step.
+
+<details><summary>Answer</summary>
+
+**Definitions:** β = I_C/I_B and γ = I_En/(I_En + I_Ep) = 1/(1 + I_Ep/I_En).
+
+I_En = electron current injected from the emitter into the base. I_Ep = hole current injected from the base into the emitter.
+
+**Short base:** no recombination in the base, and I_CB0 is ignored. So the collector current is all of the injected electron current, **I_C = I_En**, and the base current is just the hole injection into the emitter, **I_B = I_Ep**.
+
+**Substitute:**
+
+$$\gamma = \frac{1}{1 + I_B/I_C} = \frac{1}{1 + 1/\beta}$$
+
+From: §2, Equation 36
+
+</details>
+
+---
+
+### Q4 (Tutorial Ch4 Q4)
+
+Find the ratio of emitter doping to base doping for the npn BJT in Q3 to give γ = 0.996. The electron diffusion constant is twice the hole diffusion constant, and the electron and hole diffusion lengths are equal.
+
+<details><summary>Answer</summary>
+
+From the diode currents on the formula sheet, the exponentials cancel:
+
+$$\gamma = \frac{1}{1 + \dfrac{D_pL_np_n}{D_nL_pn_p}}, \qquad p_n = \frac{n_i^2}{N_D},\; n_p = \frac{n_i^2}{N_A} \;\Rightarrow\; \gamma = \frac{1}{1 + \dfrac{D_pL_nN_A}{D_nL_pN_D}}$$
+
+With D_n = 2D_p and L_n = L_p:
+
+$$\gamma = \frac{1}{1 + N_A/(2N_D)} \;\Rightarrow\; \frac{N_D}{N_A} = \frac{\gamma}{2(1 - \gamma)} = \frac{0.996}{0.008} = \mathbf{124.5}$$
+
+N_D (emitter) and N_A (base) here. A heavier emitter = γ closer to 1.
+
+From: §2, Equation 36
+
+</details>
+
+---
+
+### Q5 (Tutorial Ch4 Q5)
+
+An n⁺pn BJT: the emitter and collector widths equal their diffusion lengths, and the base is shorter than the diffusion lengths. Draw the minority carrier distribution in the emitter, base and collector in (a) forward active mode and (b) cut-off. Make the excess values sit correctly relative to the equilibrium values.
+
+<details><summary>Answer</summary>
+
+**Bulk values:** n_B0 = nᵢ²/N_AB (base), p_E0 = nᵢ²/N_DE (emitter), p_C0 = nᵢ²/N_DC (collector). N_DE > N_DC ≈ N_AB, so **p_E0 < n_B0 ≈ p_C0**. Majority concentrations don't change; minority ones change by injection across the junctions.
+
+**(a) Active mode** (EB forward, V_EB > 0; BC reverse, V_BC < 0). All layers short → straight lines.
+
+![Official answer, active](../img/21/ans-ch4-q5-active.png)
+
+n′_B = n_B0 e^(eV_EB/kT) (raised), n″_B = n_B0 e^(−e|V_BC|/kT) (≈ 0). Contacts sit at the bulk values.
+
+**(b) Cut-off** (both junctions reverse):
+
+![Official answer, cut-off](../img/21/ans-ch4-q5-cutoff.png)
+
+All the junction-edge values drop **below** the bulk values. The gradient in the base is tiny → only a small off-leakage current.
+
+From: §1, drawing checklist
+
+</details>
+
+---
+
+### Q6 (Tutorial Ch4 Q6)
+
+For the BJT in Q5, derive the expressions for the emitter, base and collector currents, and the emitter efficiency γ.
+
+<details><summary>Answer</summary>
+
+I_E = I_B + I_C. Use the active-mode profile:
+
+![Profile](../img/21/ans-ch4-q6-profile.png)
+
+**I_C** is set by the electron gradient in the base (negative gradient):
+
+$$I_C = eD_n\frac{n'_p - n''_p}{-W_B} \approx -\frac{eD_n n'_p}{W_B} = -\frac{eD_n n_{p0}}{W_B}e^{eV_{EB}/kT} \quad (n''_p \ll n'_p)$$
+
+**I_B** is the loss of carriers out of the base through the emitter junction, i.e. holes into the emitter, calculated in the emitter:
+
+$$I_B = -eD_p\frac{p'_n - p_{n0}}{x_E} \approx -\frac{eD_p p_{n0}}{x_E}e^{eV_{EB}/kT}$$
+
+**γ** = the part of I_E that reaches the collector:
+
+$$\gamma = \frac{I_n}{I_n + I_p} = \frac{D_n n_{p0}/W_B}{D_n n_{p0}/W_B + D_p p_{n0}/x_E} = \frac{1}{1 + \dfrac{D_pN_{AB}W_B}{D_nN_{DE}x_E}}$$
+
+And β = I_n/I_p = D_n N_DE x_E ÷ (D_p N_AB W_B). For a big β: **N_DE up, W_B down**. Lowering N_AB also helps but raises the base resistance; x_E is set by the technology. γ → 1 means the loss of carriers out of the base is minimised.
+
+From: §1, Equations 35 and 36
+
+</details>
+
+---
+
+### Q7 (Tutorial Ch4 Q7)
+
+Calculate the excess minority carrier charge per unit area in the base of an npn BJT at 300 K, with negligible depletion into the base. Base width 1 µm, base doping 10¹⁶ cm⁻³, V_BE = 0.6 V, V_BC = −1 V.
+
+<details><summary>Answer</summary>
+
+The excess electrons in the base form a **triangle**: Δn′_p at the EB edge falling to ≈ 0 at the BC edge, over W_B. Its area is ½ × height × width:
+
+$$Q_n = -e\,\frac{n_{p0}\left(e^{eV_{BE}/kT} - 1\right)}{2}\,W_B = -1.6\times10^{-19} \times \frac{(1.45\times10^{10})^2}{2\times10^{16}}\left(e^{0.6/0.026} - 1\right) \times 10^{-4}$$
+
+**Q_n ≈ −1.77 × 10⁻⁹ C/cm²**
+
+(The small deficit at the reverse-biased BC edge makes a negligible difference.)
+
+From: §1, Topic 12
+
+</details>
+
+---
+
+### Q8 (Tutorial Ch4 Q8)
+
+A p⁺np Si BJT has a uniform area of 2 × 10⁻⁴ cm² and a base width of 1 µm. Emitter doping 10¹⁸ cm⁻³, base doping 10¹⁶ cm⁻³. µ_p = 400 cm²/Vs, T = 300 K. Calculate I_C at V_EB = 0.6 V.
+
+<details><summary>Answer</summary>
+
+I_C = I_p: holes conduct in a p⁺np. The hole gradient across the base:
+
+$$I_C = eD_p\frac{p'_n}{W_B}A, \qquad D_p = \frac{kT}{e}\mu_p = 0.026 \times 400 = 10.4\ \text{cm}^2/\text{s}$$
+
+p_n0 = (1.45 × 10¹⁰)² ÷ 10¹⁶ = 2.1 × 10⁴ cm⁻³, and p′_n = p_n0 e^(0.6/0.026) = 2.2 × 10¹⁴ cm⁻³.
+
+I_C = 1.6 × 10⁻¹⁹ × 10.4 × 2.2 × 10¹⁴ ÷ 10⁻⁴ × 2 × 10⁻⁴ = **0.74 mA**
+
+(The emitter doping isn't needed for I_C: see 2014 Q1g.)
+
+From: §1, Equation 35, Topic 4 (Einstein relation)
+
+</details>
+
+---
 
 ### F2016-2a (Final 2016 Q2a)
 

@@ -328,7 +328,7 @@ grep -rni "midterm\|ssd\|EEEN20070" --include=*.md --include=*.js --include=*.ht
 - Watch for **constant mismatches** between the tutorial, the booklet and the exam paper. Tell the student to use the paper's values.
 - Watch the **units traps** the examiners mention: cm vs m, whole capacitance (pF) vs per area, µm conversions.
 - Official answers sometimes contradict the question wording (SSD Ch3 Q4) or contain arithmetic slips (SSD 2016 Q3d). Show the official answer, then flag the issue and give the corrected value.
-- When a subject has **no tutorial** for a chapter (SSD's BJT chapter), build its topics from the slides, the booklet and the past-final questions, and say so in `TOPICS.md`.
+- When a chapter has **no tutorial** yet, build its topics from the slides, the booklet and the past-final questions, and say so in `TOPICS.md`. (SSD's BJT tutorial arrived late; it was slotted into Part A of Topics 20 and 21 ahead of the past-final questions.)
 - Name the student's files neutrally (`questions-asked.md`), not after a person.
 
 ---

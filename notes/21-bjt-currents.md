@@ -1,6 +1,6 @@
 # Topic 21: BJT currents: minority carrier profiles, I_E, I_C, I_B and β
 
-Tutorial questions: none · Past finals: 2016 Q2 (all of it), 2017 Q2a to c, 2015 Q3b and c, 2014 Q1g, 2018 Q1c ix
+Tutorial questions: Ch4 Q2 to Q8 · Past finals: 2016 Q2 (all of it), 2017 Q2a to c, 2015 Q3b and c, 2014 Q1g, 2018 Q1c ix
 
 Slides: SSD_4, pages 10 to 15. Booklet §5.2 and §5.3 (pages 74 to 78), and §5.6 (page 80).
 

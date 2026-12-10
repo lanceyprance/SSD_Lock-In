@@ -61,12 +61,12 @@ Questions you got lost on. Redo these before the exam.
 
 ## Chapter 4: The BJT (slides SSD_4)
 
-There is **no BJT tutorial sheet**. These topics are built from the slides, the booklet and the BJT questions in every past final.
+The Ch4 tutorial (8 questions, with answers) plus the BJT question in every past final.
 
 | # | Topic | Slides | Tutorial and past-final Qs | Weight | Notes | Qs done |
 |---|---|---|---|---|---|---|
-| 20 | [BJT operation: injector + collector, modes, band diagrams](notes/20-bjt-operation.md) | 1–9, 16, 22–27 | [2018 Q3a b, 2015 Q3a, 2016 Q1c, 2014 Q1f](questions/20-bjt-operation.md) | ●●● (a whole question every year) | ☐ | ☐ |
-| 21 | [BJT currents: minority profiles, I_E, I_C, I_B, β](notes/21-bjt-currents.md) | 10–15 | [2016 Q2, 2017 Q2a–c, 2015 Q3b c, 2014 Q1g](questions/21-bjt-currents.md) | ●●● | ☐ | ☐ |
+| 20 | [BJT operation: injector + collector, modes, band diagrams](notes/20-bjt-operation.md) | 1–9, 16, 22–27 | [Ch4 Q1 · 2018 Q3a b, 2015 Q3a, 2016 Q1c, 2014 Q1f](questions/20-bjt-operation.md) | ●●● (a whole question every year) | ☐ | ☐ |
+| 21 | [BJT currents: minority profiles, I_E, I_C, I_B, β](notes/21-bjt-currents.md) | 10–15 | [Ch4 Q2–Q8 · 2016 Q2, 2017 Q2a–c, 2015 Q3b c, 2014 Q1g](questions/21-bjt-currents.md) | ●●● | ☐ | ☐ |
 | 22 | [BJT small signal: base width modulation, g_m, R_π, R_o](notes/22-bjt-small-signal.md) | 17–21 | [2018 Q3c, 2017 Q2d–f](questions/22-bjt-small-signal.md) | ●● | ☐ | ☐ |
 
 ## Past finals

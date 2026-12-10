@@ -1,6 +1,6 @@
 # Topic 20: The BJT: how it works, modes and band diagrams
 
-Tutorial questions: none (there is no BJT tutorial) · Past finals: 2018 Q3a and b, 2015 Q3a, 2016 Q1c i and ii, 2014 Q1f, 2017 Q1j, 2018 Q1c x
+Tutorial questions: Ch4 Q1 · Past finals: 2018 Q3a and b, 2015 Q3a, 2016 Q1c i and ii, 2014 Q1f, 2017 Q1j, 2018 Q1c x
 
 Slides: SSD_4, pages 1 to 9, 16, 22 to 27. Booklet §5.1 and §5.4 (pages 72 to 74, 78 and 79).
 
