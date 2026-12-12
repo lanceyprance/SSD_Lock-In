@@ -455,6 +455,16 @@ Show your method and either route gets marks.
 
 ---
 
+<br>
+
+**Q: Ch2 Q5: is V₀ = 0.82 V the difference between E_V on the n side and E_V on the p side?**
+
+- **Yes.** eV₀ is the step between the two sides. E_C, E_V and E_i all step by the same eV₀, because E_G is the same on both sides.
+- ⚠️ The question says E_G ≈ 1 eV. With that, the E_V route gives (1 − 0.15) − 0.14 = 0.71 eV, not 0.82. With the real 1.12 eV it gives 0.83 eV ✓.
+- The safe route is E_i: 0.41 + 0.41 = 0.82, or just the formula sheet's V_bi.
+
+📍 [Notes 10 §5](notes/10-pn-zero-bias.md)
+
 ---
 
 ## Topic 15 — MOS capacitor
