@@ -398,6 +398,20 @@ Lines = E_C, E_F, E_V. Gaps = eV, eV₀, E_G. Arrows = ℰ.
 
 📍 [Notes 09](notes/09-metal-semiconductor.md)
 
+<br>
+
+**Q: Explain the bending rules and the up/down table (ohmic vs Schottky).**
+
+- Three contact rules: E_F is **flat** everywhere; **far away** each side looks like it did alone; all the change is a **bend near the junction**.
+- A metal has huge numbers of electrons, so its extra charge sits in a thin sheet at the surface. No bend in the metal. Si has few carriers, so its charge spreads deep: **the Si does all the bending**.
+- **Key fact:** the closer a band is to E_F, the more carriers it holds (n = N_C e^−(E_C−E_F)/kT, p = N_V e^−(E_F−E_V)/kT).
+- n-type, bend **up**: E_C moves away from E_F, fewer electrons at the contact, a barrier → **Schottky**. Bend **down**: E_C closer to E_F, electrons pile up → **ohmic**.
+- p-type is the mirror: bend **up** brings E_V closer to E_F, more holes → **ohmic**; bend **down** → **Schottky**.
+- The bend direction comes from the workfunctions: electrons flow from the **smaller** φ to the bigger φ. n-Si with φ_m > φ_s loses electrons → bends up → Schottky.
+- One line: **more majority carriers at the contact = ohmic, fewer = Schottky.**
+
+📍 [Notes 09](notes/09-metal-semiconductor.md) · [Topic 8](notes/08-contact.md)
+
 ---
 
 ## Topic 10 — pn diode at zero bias
