@@ -490,6 +490,16 @@ Show your method and either route gets marks.
 
 📍 [Notes 15 §2](notes/15-mos-capacitor.md)
 
+<br>
+
+**Q: If nothing crosses the oxide, how do electrons get from the Si to the gate (2016 Q3b)?**
+
+- They go **around**: out of the bulk contact, through the outside wire, into the gate. "Zero bias" means gate and bulk are wired together at 0 V.
+- Like charging a capacitor: no charge crosses the gap, it builds up on the two plates (gate and Si surface).
+- Slide 8 says "no transfer" only because it picks φ_m = φ_s, so nothing needs to move.
+
+📍 [Notes 15 §1](notes/15-mos-capacitor.md)
+
 ## Topic 16 — MOS C–V
 
 (none yet)

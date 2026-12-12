@@ -70,7 +70,7 @@ Sketch the band diagram (E_C, E_V, E_F) along y, from the gate down into the sub
 
 <details><summary>Answer</summary>
 
-φ_G > φ_p, so the Si's E_F starts higher. Electrons move from the Si to the gate. The Si surface goes positive: **accumulation**.
+φ_G > φ_p, so the Si's E_F starts higher. Electrons move from the Si to the gate, through the outside wire (not through the oxide). The Si surface goes positive: **accumulation**.
 
 ![Official answer 2016 Q3b](../img/15/ans-2016-q3b.png)
 

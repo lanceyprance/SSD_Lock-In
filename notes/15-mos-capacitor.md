@@ -68,6 +68,8 @@ This is called the **flat band** condition.
 
 **Why no electrons cross:** the oxide is a perfect insulator (slide point 4: ρ_SiO₂ = 0).
 
+**When φ_m ≠ φ_s, charge does move, but around the oxide:** through the outside wire between the gate and the bulk contact, like charging a capacitor. It piles up on either side of the oxide (booklet footnote 65).
+
 <br>
 
 ### What if φ_m ≠ φ_s?
@@ -78,7 +80,7 @@ This is called the **flat band** condition.
 
 - Left: before contact. φ_m < φ_s, so E_F of the metal is **higher** than E_F of the Si.
 - Right: after contact. The Fermi levels line up (Topic 8 rule).
-- Electrons left the metal for the Si. The Si surface lost holes. A depletion region of width **d** forms, and the Si bands bend **down** at the surface.
+- Electrons went from the metal to the Si, **through the outside wire** (the oxide blocks them). The Si surface lost holes. A depletion region of width **d** forms, and the Si bands bend **down** at the surface.
 - E_vac is no longer flat. It has a step across the oxide and a bend in the Si.
 
 **So:** the workfunction difference alone can put the surface in depletion (or accumulation) with **no gate voltage**.
@@ -96,7 +98,7 @@ A gate has φ_G = φ_p + 1 V on p-type Si (2016 Q3b). At zero bias, is the surfa
 
 φ_G > φ_p, so the Si Fermi level starts **higher** than the gate's.
 
-Electrons flow from the Si to the gate. The gate goes negative, the Si surface goes positive.
+Electrons flow from the Si to the gate **through the outside wire** that joins the gate and bulk contacts (nothing crosses the oxide). The gate goes negative, the Si surface goes positive.
 
 Positive surface = extra holes = **accumulation**. Bands bend **up** at the surface.
 
