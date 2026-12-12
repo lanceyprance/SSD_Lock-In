@@ -465,6 +465,18 @@ Show your method and either route gets marks.
 
 📍 [Notes 10 §5](notes/10-pn-zero-bias.md)
 
+<br>
+
+**Q (Topic 13): Why is L_n the length of the p-type side?**
+
+- The subscript names the **carrier**, not the side. L_n belongs to **electrons**, L_p to **holes**.
+- Electrons are **minority** carriers on the **p side**. That's where they diffuse, so J_n is worked out there, over the p region's length.
+- Same for holes: minority on the n side, so L_p is the n region's length.
+- Hook: "the n in L_n is the electron, and electrons are the visitors on the p side."
+- 2017 Q1g: using L_n instead of L_p for the n region was the common mistake.
+
+📍 [Notes 13](notes/13-diode-current.md)
+
 ---
 
 ## Topic 15 — MOS capacitor
