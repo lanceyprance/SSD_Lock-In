@@ -481,7 +481,14 @@ Show your method and either route gets marks.
 
 ## Topic 15 — MOS capacitor
 
-(none yet)
+**Q: If V < 0 on the gate, doesn't the field point from the p-Si to the metal?**
+
+- **Yes.** The Si is grounded (0 V) and the gate is negative. A field points from high voltage to low: **from the Si to the gate**.
+- Holes are positive, so they move **with** the field, towards the gate. The oxide stops them, so they pile up at the surface: **accumulation**.
+- V > 0 flips it: the field points from the gate into the Si, holes are pushed away (depletion). Push harder and electrons, moving against the field, are pulled to the surface (inversion).
+- Band check: V < 0 raises the gate's E_F by e|V|, the Si bands bend **up** at the surface, E_V comes closer to E_F, more holes.
+
+📍 [Notes 15 §2](notes/15-mos-capacitor.md)
 
 ## Topic 16 — MOS C–V
 
